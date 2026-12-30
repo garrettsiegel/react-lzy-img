@@ -94,7 +94,7 @@ export function Footer() {
         {/* COPYRIGHT */}
         <div className="mt-12 border-t border-gray-200 pt-8 text-center dark:border-gray-800">
           <p className="text-xs uppercase tracking-[0.14em] text-gray-500 dark:text-gray-400">
-            © 2026 Garrett Siegel. All rights reserved.
+            © 2026 <a className="focus-ring underline underline-offset-4" href="https://garrettsiegel.com/">Garrett Siegel</a>. All rights reserved.
           </p>
         </div>
       </div>
